@@ -1,0 +1,4 @@
+escenario,nombre,recomendado_marco,recomendado_linea_base,coincide_primer_lugar,kendall_tau,mcc_recomendado,mcc_linea_base,wilcoxon_p,a12,magnitud,diferencia_mediana_mcc,pares
+E1,Poco cómputo,lr,rf,False,0.6,0.4193787237949943,0.45775595852834855,1.7106597437436288e-11,0.2951,mediano,-0.04288749356067589,100
+E2,Explicabilidad,lr,rf,False,0.7999999999999999,0.4193787237949943,0.45775595852834855,1.7106597437436288e-11,0.2951,mediano,-0.04288749356067589,100
+E3,Crecimiento,lr,rf,False,0.6,0.4193787237949943,0.45775595852834855,1.7106597437436288e-11,0.2951,mediano,-0.04288749356067589,100

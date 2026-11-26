@@ -1,0 +1,29 @@
+{
+  "fecha_hora": "2026-11-13T11:21:00",
+  "sistema_operativo": "Windows 10 (10.0.19045)",
+  "procesador": "AMD Ryzen 7 8700F 8-Core Processor",
+  "nucleos_fisicos": 8,
+  "nucleos_logicos": 16,
+  "frecuencia_mhz": 4101.0,
+  "ram_total_gb": 15.6,
+  "python": "3.11.9",
+  "uso_gpu": "no (todos los modelos se ejecutan en el procesador)",
+  "bibliotecas": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.5.2",
+    "imbalanced-learn": "0.12.4",
+    "xgboost": "2.1.3",
+    "shap": "0.46.0",
+    "skl2onnx": "1.17.0",
+    "onnx": "1.16.1",
+    "onnxmltools": "1.13.0",
+    "onnxruntime": "1.19.2",
+    "psutil": "6.1.0",
+    "matplotlib": "3.9.2",
+    "streamlit": "1.39.0",
+    "pytest": "8.3.3",
+    "PyYAML": "6.0.2"
+  }
+}

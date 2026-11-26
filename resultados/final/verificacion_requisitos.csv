@@ -1,0 +1,8 @@
+requisito,descripcion,cumple,evidencia
+RF1,Cargar y depurar los datos,True,"datos_resumen.csv: 1.3: 125→125, 1.4: 178→175, 1.5: 293→290, 1.6: 351→347, 1.7: 745→724"
+RF2,Entrenar y evaluar con un protocolo común,True,bitacora.csv: 500 de 500 filas; 0 errores registrados
+RF3,Calcular los indicadores de los cinco criterios,True,"indicadores.csv: 5 modelos, sin valores faltantes"
+RF4,"Normalizar, ponderar y ordenar con TOPSIS",True,ordenes.csv: un orden por cada uno de los 3 escenarios
+RF5,Comparar con el orden por métricas,True,"comparacion.csv: primer lugar, tau de Kendall, Wilcoxon y A12"
+RF6,Analizar la estabilidad ante cambios en los pesos,True,estabilidad.csv: 1000 simulaciones por escenario
+RF7,Mostrar y exportar los resultados,True,Archivos exportados en la carpeta de resultados; interfaz: streamlit run app.py

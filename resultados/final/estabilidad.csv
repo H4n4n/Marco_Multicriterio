@@ -1,0 +1,4 @@
+escenario,primer_lugar_original,porcentaje_mantiene_primer_lugar,spearman_media,spearman_minima,porcentaje_orden_identico
+E1,lr,100.0,0.9158,0.7,52.2
+E2,lr,100.0,0.9999999999999999,0.9999999999999999,100.0
+E3,lr,100.0,0.9987999999999999,0.8999999999999998,98.8

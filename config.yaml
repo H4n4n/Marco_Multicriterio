@@ -1,0 +1,51 @@
+# Configuración del prototipo. Todo lo que afecta a los resultados está aquí,
+# para que cualquiera pueda revisarlo y repetir la ejecución.
+
+semilla_base: 2026          # la iteración i usa la semilla semilla_base + i
+iteraciones: 100            # iteraciones de bootstrap fuera de muestra
+
+datos:
+  carpeta: data/raw
+  version_evaluacion: "1.7"
+  versiones_entrenamiento: ["1.3", "1.4", "1.5", "1.6"]   # prueba entre versiones
+
+# Modelos evaluados (ver marco/modelos.py para las rejillas de hiperparámetros)
+modelos: [lr, svm, rf, xgb, mlp]
+
+evaluacion:
+  umbral: 0.5               # probabilidad a partir de la cual una clase se considera defectuosa
+  pliegues_ajuste: 3        # validación cruzada interna para elegir hiperparámetros
+  n_jobs_ajuste: -1         # núcleos para el ajuste de hiperparámetros (no afecta las mediciones)
+  repeticiones_inferencia: 5
+  fraccion_escalabilidad: 0.25
+  memoria_aislada: true      # mide la memoria en un proceso nuevo (más preciso)
+  repeticiones_entre_versiones: 10
+
+shap:
+  instancias: 50            # clases de prueba que se explican en cada iteración
+  fondo: 25                 # clases de entrenamiento usadas como referencia
+  evaluaciones: 205         # evaluaciones por instancia en el explicador por permutación
+  top: 5                    # atributos principales para el índice de Jaccard
+  umbral_importancia: 0.80  # proporción de importancia acumulada
+
+# Orden de importancia de los criterios en cada escenario (de mayor a menor).
+# Los pesos se calculan con el método del centroide de rango (ROC).
+escenarios:
+  E1:
+    nombre: Poco cómputo
+    orden: [costo, rendimiento, escalabilidad, integracion, interpretabilidad]
+  E2:
+    nombre: Explicabilidad
+    orden: [interpretabilidad, rendimiento, integracion, costo, escalabilidad]
+  E3:
+    nombre: Crecimiento
+    orden: [escalabilidad, rendimiento, integracion, costo, interpretabilidad]
+
+estabilidad:
+  simulaciones: 1000
+  variacion: 0.20           # cada peso varía al azar hasta en ±20 %
+
+# Modo de prueba (Fase 3 de la DSRM): ejecución corta sobre la versión 1.6
+prueba:
+  iteraciones: 10
+  version_evaluacion: "1.6"

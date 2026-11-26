@@ -1,0 +1,31 @@
+modelo,item,puntos,evidencia
+lr,1. Uso desde Java,2,lr.onnx (1 KB); diferencia máxima de probabilidad frente al original = 1.13e-07
+lr,2. Dependencias,2,"2 bibliotecas: numpy, scikit-learn"
+lr,3. Tamaño del modelo guardado,2,lr.joblib: 0.00 MB
+lr,4. Preprocesamiento por replicar,2,1 paso(s): StandardScaler
+lr,5. Automatización,2,"Un solo comando (python -m marco ejecutar); ciclo de ajuste, entrenamiento y evaluación: mediana de 0.0 s"
+lr,Total,10,
+svm,1. Uso desde Java,2,svm.onnx (57 KB); diferencia máxima de probabilidad frente al original = 7.34e-06
+svm,2. Dependencias,2,"2 bibliotecas: numpy, scikit-learn"
+svm,3. Tamaño del modelo guardado,2,svm.joblib: 0.10 MB
+svm,4. Preprocesamiento por replicar,2,1 paso(s): StandardScaler
+svm,5. Automatización,2,"Un solo comando (python -m marco ejecutar); ciclo de ajuste, entrenamiento y evaluación: mediana de 0.2 s"
+svm,Total,10,
+rf,1. Uso desde Java,2,rf.onnx (1868 KB); diferencia máxima de probabilidad frente al original = 1.65e-07
+rf,2. Dependencias,2,"2 bibliotecas: numpy, scikit-learn"
+rf,3. Tamaño del modelo guardado,2,rf.joblib: 3.89 MB
+rf,4. Preprocesamiento por replicar,2,0 paso(s): ninguno
+rf,5. Automatización,2,"Un solo comando (python -m marco ejecutar); ciclo de ajuste, entrenamiento y evaluación: mediana de 0.6 s"
+rf,Total,10,
+xgb,1. Uso desde Java,2,xgb.onnx (223 KB); diferencia máxima de probabilidad frente al original = 1.71e-07
+xgb,2. Dependencias,2,"2 bibliotecas: numpy, xgboost"
+xgb,3. Tamaño del modelo guardado,2,xgb.joblib: 0.36 MB
+xgb,4. Preprocesamiento por replicar,2,0 paso(s): ninguno
+xgb,5. Automatización,2,"Un solo comando (python -m marco ejecutar); ciclo de ajuste, entrenamiento y evaluación: mediana de 0.4 s"
+xgb,Total,10,
+mlp,1. Uso desde Java,2,mlp.onnx (15 KB); diferencia máxima de probabilidad frente al original = 2.47e-07
+mlp,2. Dependencias,2,"2 bibliotecas: numpy, scikit-learn"
+mlp,3. Tamaño del modelo guardado,2,mlp.joblib: 0.09 MB
+mlp,4. Preprocesamiento por replicar,2,1 paso(s): StandardScaler
+mlp,5. Automatización,2,"Un solo comando (python -m marco ejecutar); ciclo de ajuste, entrenamiento y evaluación: mediana de 1.6 s"
+mlp,Total,10,
